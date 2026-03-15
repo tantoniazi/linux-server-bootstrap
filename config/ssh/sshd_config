@@ -1,0 +1,8 @@
+# SSH hardening - used as reference; actual applied via /etc/ssh/sshd_config.d/99-bootstrap-hardening.conf
+# Only safe options are written to the drop-in. Do not replace full sshd_config on a live server.
+PermitRootLogin no
+MaxAuthTries 3
+PubkeyAuthentication yes
+PasswordAuthentication yes
+PermitEmptyPasswords no
+X11Forwarding no
